@@ -176,4 +176,4 @@ Commercial use, commercial distribution, and integration into commercial product
 
 Copyright © 2026 İdea Teknoloji Çözümleri. All rights reserved.
 
-Please refer to the [LICENCE](https://github.com/kadersaribulak/XP-AUG/blob/main/LICENSE) file for the full licensing terms.
+Please refer to the [LICENCE](https://github.com/kadersaribulak/XP-AUG/blob/main/LICENSE.md) file for the full licensing terms.
