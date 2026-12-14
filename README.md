@@ -170,6 +170,9 @@ python experiments/run_experiments.py XP-AUG_Project_XP-AUG.zip --out results --
 
 ## License
 
-XP-AUG is released under the [MIT License](LICENSE).
+XP-AUG is freely available for non-commercial academic research, educational, and other non-commercial purposes.
 
-The Idea Technology Solutions name and logo in `assets/` are trademarks of their owner and are not covered by the MIT License.
+Commercial use, commercial distribution, and integration into commercial products or services require prior written permission from İdea Teknoloji Çözümleri.
+
+Copyright © 2026 İdea Teknoloji Çözümleri. All rights reserved.
+
