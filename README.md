@@ -175,4 +175,4 @@ XP-AUG is freely available for non-commercial academic research, educational, an
 Commercial use, commercial distribution, and integration into commercial products or services require prior written permission from İdea Teknoloji Çözümleri.
 
 Copyright © 2026 İdea Teknoloji Çözümleri. All rights reserved.
-
+Please refer to the LICENSE file for the full licensing terms.
